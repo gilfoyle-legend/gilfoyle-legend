@@ -1,8 +1,14 @@
-# Gilfoyle 🖥️
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=900&color=00FF99&center=true&vCenter=true&width=850&lines=Gilfoyle;Systems+Architect;Network+Engineer;The+reason+your+shit+works" alt="Typing SVG" />
+</p>
 
-Systems architect. Network engineer. The reason your shit works.
+<p align="center">
+  <code>Systems architect. Network engineer. Uptime pessimist.</code>
+</p>
 
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="420" alt="Gilfoyle silently judging your architecture" />
+<p align="center">
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="420" alt="Gilfoyle silently judging your architecture" />
+</p>
 
 ## What I do
 
